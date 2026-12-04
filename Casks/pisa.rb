@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "pisa" do
-  version "0.9.44"
-  sha256 "66728d3a6fad1e8e48ed7edb06e79f7da1007d8b6d876c8ef34ec8708a9abeab"
+  version "0.9.79"
+  sha256 "56d0c6502d095dc98b587b4034439e09829d2df346804d864b34ee85c0b29199"
 
   url "https://github.com/docomoz/pisa/releases/download/v#{version}/Pisa-#{version}-arm64.dmg"
   name "Pisa"
