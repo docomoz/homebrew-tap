@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "pisa" do
-  version "0.9.144"
-  sha256 "5f93a9d139bb4636f30f8687db5e0952c35a024947e535a0ac4fb7e049974250"
+  version "1.0.0"
+  sha256 "117e1b7a24cdc07ef537cbde466a582e2adaf10ca3741c7ee736361d0a60f3c8"
 
   url "https://github.com/docomoz/pisa/releases/download/v#{version}/Pisa-#{version}-arm64.dmg"
   name "Pisa"
@@ -21,9 +21,4 @@ cask "pisa" do
   app "Pisa.app"
 
   uninstall quit: "com.docomoz.pisa"
-
-  caveats <<~EOS
-    This build has not been notarized by Apple. Before the first launch, run:
-      xattr -dr com.apple.quarantine "#{appdir}/Pisa.app"
-  EOS
 end
